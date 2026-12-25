@@ -1,0 +1,6 @@
+{
+  "name": "Tomlumi Academy",
+  "description": "Tomlumi Academy: Official academic, educational, technology, and business management system founded and directed by Thomas Sikalumbi. Dedicated certificate programs at tomlumiacademy.ts.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
